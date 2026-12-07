@@ -105,13 +105,13 @@
     "channels": [
       {
         "label": "E-mail",
-        "value": "victor@exemplo.com",
-        "url": ""
+        "value": "victormvenuto06@gmail.com",
+        "url": "mailto:victormvenuto06@gmail.com"
       },
       {
         "label": "WhatsApp",
         "value": "(35) 99832-5269",
-        "url": "https://wa.me/5535998325269?text=Ol%C3%A1%2C%20Victor%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20um%20site."
+        "url": "https://wa.me/5535998325269?text=Ol%C3%A1%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20um%20site."
       },
       {
         "label": "LinkedIn",
@@ -125,8 +125,23 @@
       },
       {
         "label": "99Freelas",
-        "value": "99freelas.com.br",
-        "url": "https://www.99freelas.com.br"
+        "value": "Meu perfil na 99Freelas",
+        "url": "https://www.99freelas.com.br/user/VictorVenuto"
+      },
+      {
+        "label": "Fiverr",
+        "value": "Meu perfil no Fiverr",
+        "url": "https://www.fiverr.com/sellers/viictor_ai"
+      },
+      {
+        "label": "Upwork",
+        "value": "Meu perfil na Upwork",
+        "url": "https://www.upwork.com/freelancers/~010b7e7bf361b95e15"
+      },
+      {
+        "label": "Behance",
+        "value": "Meu portfólio no Behance",
+        "url": "https://www.behance.net/victorvenuto1"
       }
     ]
   },
