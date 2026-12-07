@@ -16,6 +16,7 @@
     "live": "https://selecthit.com.br",
     "code": "",
     "img": "/uploads/selecthit.png",
+    "pdf": "/uploads/selecthit.pdf",
     "featured": true,
     "about": "O SelectHit é uma jukebox digital para bares, restaurantes, adegas e academias. O cliente escaneia o QR code da mesa, escolhe uma música no Spotify ou um vídeo no YouTube, paga R$ 2 por Pix e entra na fila, sem baixar aplicativo nem fazer cadastro.\n\nO estabelecimento também não instala nada: abre dois links no navegador, um na TV (que toca os vídeos e mostra a fila) e outro no painel do dono. Não há mensalidade: 80% de cada pedido fica com o estabelecimento e vira saldo, que ele saca por Pix.\n\nDesenvolvi o produto inteiro, do servidor e das regras da fila até as telas, os pagamentos, o painel administrativo e a publicação em servidor próprio.",
     "done": [
@@ -42,6 +43,48 @@
       "SMTP: e-mails automáticos para os estabelecimentos",
       "Ubuntu, Caddy e systemd: publicação em VPS com HTTPS e scripts de instalação, atualização e backup",
       "React e Remotion: vídeo de anúncio do produto feito em código"
+    ]
+  },
+  {
+    "id": "p_studio",
+    "n": "Studio Bárbara Teodoro",
+    "c": "Site",
+    "k": "dash",
+    "col": "#b07a5a",
+    "d": "Site, agendamento online e painel de gestão completo para um studio de beleza: agenda por profissional, fichas de clientes, comandas, estoque, financeiro e contabilidade num lugar só.",
+    "t": [
+      "Node.js",
+      "SQLite",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Google Agenda"
+    ],
+    "live": "",
+    "code": "",
+    "img": "/uploads/studio-barbara-teodoro.jpg",
+    "pdf": "/uploads/studio-barbara-teodoro-v2.pdf",
+    "featured": true,
+    "about": "Sistema feito sob medida para o Studio Bárbara Teodoro, um studio de beleza com várias profissionais. Ele junta o site do studio, o agendamento online e o painel que organiza o dia a dia: agenda, clientes, vendas, estoque e dinheiro.\n\nA cliente escolhe o procedimento, a profissional e o horário pelo celular, sem ligar nem esperar resposta no WhatsApp. No painel, cada pessoa da equipe entra com o próprio usuário e vê só as áreas liberadas para ela.\n\nDesenvolvi o projeto inteiro, do servidor e do banco de dados até as telas do site e do painel. O sistema está concluído e ainda não foi lançado.",
+    "done": [
+      "Site do studio com galeria de fotos, procedimentos e página de links para a bio do Instagram",
+      "Agendamento online geral, por profissional, por categoria ou por procedimento, com QR code para cada link",
+      "Agenda por profissional com bloqueio de horários e de dias inteiros (folga, férias, curso)",
+      "Sincronização com o Google Agenda: o agendamento vira evento e os compromissos do Google bloqueiam o horário",
+      "Ficha de cada cliente: histórico, quanto gastou, quanto deve, limite de crédito, fotos e observações",
+      "Ficha de anamnese e termo de consentimento digitais, assinados com o dedo no celular",
+      "Lembrete de manutenção e mensagens de pós-atendimento prontas para o WhatsApp, com pedido de avaliação no Google",
+      "Comandas com procedimentos e produtos: ao fechar, lança o recebimento, baixa o estoque e conclui o atendimento",
+      "Estoque com tabela de preços, curva ABC, giro de mercadorias, ficha técnica e previsão de compras pela agenda",
+      "Contas a pagar e a receber, caixa e bancos, cartões, fluxo de caixa e contabilidade",
+      "Usuários com permissões por área (recepção, profissional, financeiro, estoque, administradora)"
+    ],
+    "stack": [
+      "Node.js: servidor e regras de negócio, sem instalar pacotes",
+      "SQLite: agenda, clientes, vendas, estoque e financeiro",
+      "HTML, CSS e JavaScript: site, agendamento e painel, sem framework",
+      "Google Calendar API: sincronização das agendas por OAuth",
+      "WhatsApp: mensagens prontas com link para a cliente"
     ]
   }
 ]
