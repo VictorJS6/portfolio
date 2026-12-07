@@ -1,0 +1,134 @@
+{
+  "name": "Victor Venuto",
+  "role": "Desenvolvedor web",
+  "hero": {
+    "title": "Sites rápidos, bonitos e que trazem clientes.",
+    "text": "Sou Victor, desenvolvedor web. Crio sites institucionais, landing pages e lojas virtuais, do layout ao site no ar, com código limpo e atenção ao celular.",
+    "facts": [
+      "Responsivo em qualquer tela",
+      "SEO e performance",
+      "Entrega com suporte"
+    ]
+  },
+  "projectsIntro": "Uma seleção dos sites que desenvolvi. Cada um foi pensado para o objetivo do cliente: vender, captar contatos ou organizar a operação.",
+  "services": [
+    {
+      "h": "Sites institucionais",
+      "p": "Apresente sua empresa com um site profissional, rápido e fácil de atualizar.",
+      "b": "A partir de 1 semana",
+      "i": "site"
+    },
+    {
+      "h": "Landing pages",
+      "p": "Páginas focadas em conversão para campanhas, lançamentos e captação de leads.",
+      "b": "A partir de 3 dias",
+      "i": "landing"
+    },
+    {
+      "h": "Lojas virtuais",
+      "p": "Catálogo, carrinho, frete e pagamento, prontos para vender todos os dias.",
+      "b": "A partir de 2 semanas",
+      "i": "shop"
+    }
+  ],
+  "steps": [
+    {
+      "h": "Conversa",
+      "p": "Entendo seu negócio, seu público e o que o site precisa resolver."
+    },
+    {
+      "h": "Proposta e layout",
+      "p": "Envio escopo, prazo e valor. Aprovado, desenho as telas para você validar."
+    },
+    {
+      "h": "Desenvolvimento",
+      "p": "Programo o site com prévias online para você testar no celular e no computador."
+    },
+    {
+      "h": "Entrega e suporte",
+      "p": "Publico, configuro domínio e e-mail, e acompanho os primeiros dias no ar."
+    }
+  ],
+  "tools": [
+    {
+      "n": "HTML e CSS",
+      "k": "base"
+    },
+    {
+      "n": "JavaScript",
+      "k": "front"
+    },
+    {
+      "n": "React",
+      "k": "front"
+    },
+    {
+      "n": "Next.js",
+      "k": "front"
+    },
+    {
+      "n": "Vue",
+      "k": "front"
+    },
+    {
+      "n": "Tailwind",
+      "k": "estilo"
+    },
+    {
+      "n": "Node.js",
+      "k": "back"
+    },
+    {
+      "n": "PHP / Laravel",
+      "k": "back"
+    },
+    {
+      "n": "WordPress",
+      "k": "CMS"
+    },
+    {
+      "n": "MySQL",
+      "k": "dados"
+    },
+    {
+      "n": "Figma",
+      "k": "design"
+    },
+    {
+      "n": "Git",
+      "k": "versão"
+    }
+  ],
+  "contact": {
+    "title": "Vamos tirar seu site do papel?",
+    "text": "Conte um pouco do projeto. Respondo com uma proposta e um prazo realista.",
+    "channels": [
+      {
+        "label": "E-mail",
+        "value": "victor@exemplo.com",
+        "url": ""
+      },
+      {
+        "label": "WhatsApp",
+        "value": "(35) 99832-5269",
+        "url": "https://wa.me/5535998325269?text=Ol%C3%A1%2C%20Victor%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20um%20site."
+      },
+      {
+        "label": "LinkedIn",
+        "value": "linkedin.com/in/victorvenuto",
+        "url": "https://www.linkedin.com/in/victorvenuto"
+      },
+      {
+        "label": "Workana",
+        "value": "Meu perfil na Workana",
+        "url": "https://www.workana.com/freelancer/f5f2c64e51a7923f5b418f82382737de"
+      },
+      {
+        "label": "99Freelas",
+        "value": "99freelas.com.br",
+        "url": "https://www.99freelas.com.br"
+      }
+    ]
+  },
+  "sampleNote": false
+}

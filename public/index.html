@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victor Venuto · Desenvolvedor Web</title>
+<meta name="description" content="Sites institucionais, landing pages e lojas virtuais, do layout ao site no ar. Portfólio de Victor Venuto, desenvolvedor web full stack.">
+<link rel="canonical" href="https://victorvenuto.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://victorvenuto.com.br/">
+<meta property="og:site_name" content="Victor Venuto">
+<meta property="og:title" content="Victor Venuto · Desenvolvedor Web">
+<meta property="og:description" content="Sites rápidos, bonitos e que trazem clientes. Veja os projetos: Select Hit e Studio Bárbara Teodoro.">
+<meta property="og:image" content="https://victorvenuto.com.br/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/loader.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=18">
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite" aria-label="Carregando o site">
+  <div class="ld">
+    <div class="ld-mark"><img src="img/logo-mark.svg" alt="" width="84" height="62"></div>
+    <div class="ld-name"><strong data-k="name">Victor Venuto</strong><span data-k="role">Desenvolvedor web</span></div>
+    <div class="ld-count"><span class="ld-bar"><i></i></span><output>0%</output></div>
+  </div>
+</div>
+<script src="js/loader.js?v=3"></script>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav><div class="wrap">
+  <a class="logo" href="#topo"><img src="img/logo.svg" alt="" width="32" height="32"><span data-k="name">Victor Venuto</span></a>
+  <a class="l" href="#projetos">Projetos</a>
+  <a class="l" href="#servicos">Serviços</a>
+  <a class="l" href="#processo">Como trabalho</a>
+  <a class="btn" href="#contato">Pedir orçamento</a>
+</div></nav>
+
+<header class="hero" id="topo">
+  <div class="stage" id="stage" aria-label="Prévias de sites desenvolvidos"></div>
+  <div class="pitch">
+    <h1 data-k="hero.title">Sites rápidos, bonitos e que trazem clientes.</h1>
+    <p data-k="hero.text">Sou Victor, desenvolvedor web. Crio sites institucionais, landing pages e lojas virtuais, do layout ao site no ar, com código limpo e atenção ao celular.</p>
+    <div class="ctas">
+      <a class="btn" href="#projetos">Ver projetos</a>
+      <a class="btn o" href="#contato">Falar comigo</a>
+    </div>
+    <ul class="facts" id="facts"></ul>
+  </div>
+</header>
+
+<section class="band" id="projetos"><div class="wrap">
+  <div class="head">
+    <div>
+      <h2>Projetos</h2>
+      <p data-k="projectsIntro">Uma seleção dos sites que desenvolvi. Cada um foi pensado para o objetivo do cliente: vender, captar contatos ou organizar a operação.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar projetos"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note" id="note" hidden>Os projetos, links e contatos desta página são exemplos para você trocar pelos seus.</p>
+</div></section>
+
+<section class="band svc" id="servicos"><div class="wrap">
+  <div class="head"><div><h2>O que eu faço</h2><p>Do primeiro rascunho à publicação, você fala com uma pessoa só.</p></div></div>
+  <div class="grid" id="svc"></div>
+</div></section>
+
+<section class="band" id="processo"><div class="wrap">
+  <div class="head"><div><h2>Como trabalho</h2><p>Etapas claras, prazos combinados e você acompanhando tudo.</p></div></div>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap stack">
+  <div><h2>Ferramentas</h2><p style="color:var(--soft)">Escolho a tecnologia pelo projeto, não o contrário.</p></div>
+  <div class="chips" id="tools"></div>
+</div></section>
+
+<section class="band contact" id="contato"><div class="wrap in glass">
+  <div>
+    <h2 data-k="contact.title">Vamos tirar seu site do papel?</h2>
+    <p data-k="contact.text">Conte um pouco do projeto. Respondo com uma proposta e um prazo realista.</p>
+    <ul class="chan" id="chan"></ul>
+  </div>
+  <form id="f" novalidate>
+    <div class="row">
+      <label for="nome">Seu nome<input id="nome" required autocomplete="name"></label>
+      <label for="email">E-mail ou WhatsApp<input id="email" required></label>
+    </div>
+    <label for="tipo">Tipo de projeto
+      <select id="tipo"><option>Site institucional</option><option>Landing page</option><option>Loja virtual</option><option>Outro</option></select>
+    </label>
+    <label for="desc">Sobre o projeto<textarea id="desc" required placeholder="O que você precisa, prazo desejado, referências…"></textarea></label>
+    <button class="btn" type="submit">Montar mensagem</button>
+    <p id="msg" role="status"></p>
+    <div id="out"></div>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><span>© <span id="ano"></span> <span data-k="name">Victor</span> · <span data-k="role">Desenvolvedor web</span></span><a href="#topo">Voltar ao topo</a></div></footer>
+
+<dialog class="case" id="case" aria-labelledby="caseTitle"><div class="case-in" id="caseBody"></div></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="js/bg.js?v=8" defer></script>
+<script src="js/preview.js?v=4" defer></script>
+<script src="js/app.js?v=7" defer></script>
+<script src="js/shatter.js?v=4" defer></script>
+</body>
+</html>

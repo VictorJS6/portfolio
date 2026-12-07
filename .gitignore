@@ -1,0 +1,5 @@
+node_modules/
+content/messages.json
+content/auth.json
+.env
+.claude/

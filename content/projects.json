@@ -1,0 +1,47 @@
+[
+  {
+    "id": "p_selecthit",
+    "n": "SelectHit",
+    "c": "Site",
+    "k": "land",
+    "col": "#8b2fff",
+    "d": "Jukebox digital por QR code para bares: o cliente escaneia o QR da mesa, escolhe a música no Spotify ou no YouTube e paga por Pix. Tem tela de TV com a fila ao vivo e painel do dono com ganhos e saque.",
+    "t": [
+      "Python",
+      "SQLite",
+      "Pix",
+      "Spotify",
+      "YouTube"
+    ],
+    "live": "https://selecthit.com.br",
+    "code": "",
+    "img": "/uploads/selecthit.png",
+    "featured": true,
+    "about": "O SelectHit é uma jukebox digital para bares, restaurantes, adegas e academias. O cliente escaneia o QR code da mesa, escolhe uma música no Spotify ou um vídeo no YouTube, paga R$ 2 por Pix e entra na fila, sem baixar aplicativo nem fazer cadastro.\n\nO estabelecimento também não instala nada: abre dois links no navegador, um na TV (que toca os vídeos e mostra a fila) e outro no painel do dono. Não há mensalidade: 80% de cada pedido fica com o estabelecimento e vira saldo, que ele saca por Pix.\n\nDesenvolvi o produto inteiro, do servidor e das regras da fila até as telas, os pagamentos, o painel administrativo e a publicação em servidor próprio.",
+    "done": [
+      "Pedido por QR code direto no celular, sem app e sem login (o cliente é reconhecido pelo aparelho)",
+      "Pagamento por Pix com confirmação automática por webhook e consulta de garantia",
+      "Fila única misturando Spotify e YouTube, com prioridade paga cujo preço sobe conforme a disputa",
+      "Coordenador que envia cada música ao Spotify só na vez dela e pausa o Spotify quando entra um vídeo",
+      "Tela de TV com o vídeo tocando, a capa da música atual, a fila ao vivo e o QR code",
+      "Carrinho com até 5 itens pagos em um Pix só, apelido do cliente e ranking das últimas 12 horas",
+      "Painel do dono: fila, ganhos, QR code, conexões, recebimentos, saque automático, histórico e senha",
+      "Painel master da plataforma: estabelecimentos, comissão por local, aprovação de saques e chaves das integrações",
+      "Segurança: limite de pedidos por aparelho, bloqueio após senhas erradas, proteção contra acesso a dados de outros locais e backups criptografados com AES",
+      "Modo simulado completo para testar o fluxo inteiro sem chaves de API",
+      "43 testes automatizados cobrindo fila, pagamentos, saques, carrinho e segurança",
+      "Páginas por segmento (bar, restaurante, academia, adega...) e vídeo de anúncio do produto"
+    ],
+    "stack": [
+      "Python: servidor HTTP e regras de negócio, só com a biblioteca padrão",
+      "SQLite: estabelecimentos, pedidos, pagamentos e prestação de contas",
+      "HTML, CSS e JavaScript: telas do cliente, da TV e dos painéis, sem framework",
+      "Spotify Web API: conexão por OAuth, busca e controle da reprodução",
+      "YouTube Data API e oEmbed: busca de vídeos e links colados",
+      "Mercado Pago e Asaas: cobrança por Pix e confirmação por webhook",
+      "SMTP: e-mails automáticos para os estabelecimentos",
+      "Ubuntu, Caddy e systemd: publicação em VPS com HTTPS e scripts de instalação, atualização e backup",
+      "React e Remotion: vídeo de anúncio do produto feito em código"
+    ]
+  }
+]

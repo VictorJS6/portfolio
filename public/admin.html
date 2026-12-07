@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Painel do Portfólio</title>
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/admin.css?v=5">
+</head>
+<body>
+
+<!-- login -->
+<main id="login" class="login" hidden>
+  <form id="loginForm" class="card">
+    <div class="brand"><img src="/img/logo.svg" alt="" width="32" height="32"><b>Painel do portfólio</b></div>
+    <label for="senha">Senha<input id="senha" type="password" autocomplete="current-password" required></label>
+    <button class="btn" type="submit">Entrar</button>
+    <p id="loginMsg" class="err" role="alert"></p>
+  </form>
+</main>
+
+<!-- app -->
+<div id="app" class="app" hidden>
+  <aside class="side">
+    <div class="brand"><img src="/img/logo.svg" alt="" width="32" height="32"><b>Painel</b></div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="projetos" aria-selected="true">Projetos <span class="count" id="cProj"></span></button>
+      <button role="tab" data-tab="inicio">Página inicial</button>
+      <button role="tab" data-tab="contato">Contato</button>
+      <button role="tab" data-tab="mensagens">Mensagens <span class="count hot" id="cMsg"></span></button>
+      <button role="tab" data-tab="senha">Senha</button>
+    </nav>
+    <div class="sideFoot">
+      <a href="/" target="_blank" rel="noopener" class="btn o sm">Ver site</a>
+      <button id="logout" class="link">Sair</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <!-- PROJETOS -->
+    <section data-pane="projetos">
+      <header class="top">
+        <div><h1>Projetos</h1><p>O que aparece na seção Projetos da home. Os marcados como destaque aparecem no topo do site.</p></div>
+        <button class="btn" id="newProj">Novo projeto</button>
+      </header>
+      <ul class="plist" id="plist"></ul>
+    </section>
+
+    <!-- EDITOR DE PROJETO -->
+    <section data-pane="editor" hidden>
+      <header class="top">
+        <div><button class="link" id="backProj">← Voltar aos projetos</button><h1 id="edTitle">Novo projeto</h1></div>
+      </header>
+      <form id="pform" class="editor">
+        <div class="fields">
+          <label for="p_n">Nome do projeto<input id="p_n" name="n" required maxlength="80" placeholder="Ex.: Loja da Ana"></label>
+          <div class="two">
+            <label for="p_c">Categoria<input id="p_c" name="c" list="catList" maxlength="40" placeholder="Ex.: Loja virtual"></label>
+            <label for="p_k">Desenho da miniatura<select id="p_k" name="k"></select></label>
+          </div>
+          <datalist id="catList"></datalist>
+          <label for="p_d">Descrição<textarea id="p_d" name="d" maxlength="600" placeholder="O que o site faz e qual problema resolveu"></textarea></label>
+          <label for="p_t">Tecnologias <small>separadas por vírgula</small><input id="p_t" name="t" placeholder="React, Node.js, MySQL"></label>
+          <div class="two">
+            <label for="p_live">Link do site<input id="p_live" name="live" type="url" placeholder="https://"></label>
+            <label for="p_code">Link do código <small>opcional</small><input id="p_code" name="code" type="url" placeholder="https://github.com/…"></label>
+          </div>
+          <fieldset class="details">
+            <legend>Detalhes do projeto <small>aparecem quando a pessoa clica em “Ver detalhes”</small></legend>
+            <label for="p_about">Sobre o projeto<textarea id="p_about" name="about" maxlength="4000" rows="6" placeholder="Contexto, problema do cliente, como funciona e qual foi o seu papel"></textarea></label>
+            <label for="p_done">O que foi feito <small>um item por linha</small><textarea id="p_done" name="done" rows="6" placeholder="Pagamento por Pix&#10;Painel do dono com relatórios"></textarea></label>
+            <label for="p_stack">O que foi usado <small>um por linha, no formato Tecnologia: para que serviu</small><textarea id="p_stack" name="stack" rows="5" placeholder="Node.js: servidor e API&#10;PostgreSQL: banco de dados"></textarea></label>
+          </fieldset>
+          <div class="two">
+            <label for="p_col">Cor principal do site<span class="colorRow"><input id="p_col" name="col" type="color" value="#2b4de2"><output id="colOut">#2b4de2</output></span></label>
+            <label class="check" for="p_feat"><input id="p_feat" name="featured" type="checkbox">Destaque no topo da home</label>
+          </div>
+          <div class="imgBox">
+            <span class="lbl">Print do site <small>PNG, JPG ou WebP até 4 MB. Sem print, a home usa a miniatura desenhada.</small></span>
+            <div class="imgRow">
+              <label class="btn o sm" for="p_img">Escolher imagem</label>
+              <input id="p_img" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+              <button type="button" class="link" id="rmImg" hidden>Remover imagem</button>
+            </div>
+          </div>
+          <div class="imgBox">
+            <span class="lbl">PDF do projeto <small>apresentação com as telas, até 15 MB. Aparece como botão “Ver PDF do projeto”.</small></span>
+            <div class="imgRow">
+              <label class="btn o sm" for="p_pdf">Escolher PDF</label>
+              <input id="p_pdf" type="file" accept="application/pdf" hidden>
+              <a class="link" id="pdfNow" target="_blank" rel="noopener" hidden>Ver PDF atual</a>
+              <button type="button" class="link" id="rmPdf" hidden>Remover PDF</button>
+            </div>
+          </div>
+        </div>
+        <div class="previewCol">
+          <span class="lbl">Como vai aparecer na home</span>
+          <div class="pv" id="pv"></div>
+          <div class="actions">
+            <button class="btn" type="submit" id="saveProj">Salvar projeto</button>
+            <button class="btn danger o" type="button" id="delProj" hidden>Excluir</button>
+          </div>
+          <p class="err" id="pMsg" role="status"></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- INÍCIO -->
+    <section data-pane="inicio" hidden>
+      <header class="top"><div><h1>Página inicial</h1><p>Textos, serviços, etapas e ferramentas da home.</p></div></header>
+      <div class="group">
+        <h2>Você</h2>
+        <div class="two">
+          <label for="s_name">Seu nome<input id="s_name" data-path="name" maxlength="60"></label>
+          <label for="s_role">Profissão<input id="s_role" data-path="role" maxlength="80"></label>
+        </div>
+      </div>
+      <div class="group">
+        <h2>Topo</h2>
+        <label for="s_ht">Título principal<input id="s_ht" data-path="hero.title" maxlength="140"></label>
+        <label for="s_hx">Apresentação<textarea id="s_hx" data-path="hero.text" maxlength="600"></textarea></label>
+        <span class="lbl">Destaques curtos</span>
+        <div class="rep" data-rep="hero.facts" data-simple="1" data-max="6"></div>
+      </div>
+      <div class="group">
+        <h2>Seção Projetos</h2>
+        <label for="s_pi">Texto de abertura<textarea id="s_pi" data-path="projectsIntro" maxlength="400"></textarea></label>
+        <label class="check" for="s_note"><input id="s_note" type="checkbox" data-path="sampleNote">Mostrar aviso “projetos de exemplo”</label>
+      </div>
+      <div class="group"><h2>Serviços</h2><div class="rep" data-rep="services" data-max="8"></div></div>
+      <div class="group"><h2>Como trabalho</h2><div class="rep" data-rep="steps" data-max="6"></div></div>
+      <div class="group"><h2>Ferramentas</h2><div class="rep" data-rep="tools" data-max="40"></div></div>
+    </section>
+
+    <!-- CONTATO -->
+    <section data-pane="contato" hidden>
+      <header class="top"><div><h1>Contato</h1><p>Seção final da home: chamada e canais.</p></div></header>
+      <div class="group">
+        <label for="s_ct">Título<input id="s_ct" data-path="contact.title" maxlength="120"></label>
+        <label for="s_cx">Texto<textarea id="s_cx" data-path="contact.text" maxlength="400"></textarea></label>
+      </div>
+      <div class="group"><h2>Canais</h2><p class="hint">Link é opcional: use https://, mailto: ou tel:.</p><div class="rep" data-rep="contact.channels" data-max="10"></div></div>
+    </section>
+
+    <!-- MENSAGENS -->
+    <section data-pane="mensagens" hidden>
+      <header class="top"><div><h1>Mensagens</h1><p>Pedidos enviados pelo formulário de contato do site.</p></div></header>
+      <ul class="mlist" id="mlist"></ul>
+    </section>
+
+    <!-- SENHA -->
+    <section data-pane="senha" hidden>
+      <header class="top"><div><h1>Senha do painel</h1><p>Troque a senha usada para entrar aqui. Quem estiver logado em outro aparelho sai na hora.</p></div></header>
+      <form id="pwForm" class="group pwForm" novalidate>
+        <label for="pw_atual">Senha atual<input id="pw_atual" type="password" autocomplete="current-password" required></label>
+        <label for="pw_nova">Nova senha <small>pelo menos 8 caracteres</small><input id="pw_nova" type="password" autocomplete="new-password" minlength="8" maxlength="200" required></label>
+        <label for="pw_conf">Repita a nova senha<input id="pw_conf" type="password" autocomplete="new-password" required></label>
+        <label class="check" for="pw_show"><input id="pw_show" type="checkbox">Mostrar senhas</label>
+        <div class="actions"><button class="btn" type="submit" id="pwSave">Trocar senha</button></div>
+        <p class="err" id="pwMsg" role="alert"></p>
+      </form>
+    </section>
+
+    <div class="savebar" id="savebar" hidden>
+      <span>Alterações não salvas</span>
+      <button class="btn o sm" id="undoSite">Descartar</button>
+      <button class="btn sm" id="saveSite">Salvar alterações</button>
+    </div>
+  </main>
+</div>
+
+<dialog id="dlg">
+  <form method="dialog">
+    <p id="dlgText"></p>
+    <div class="actions"><button class="btn o sm" value="no">Cancelar</button><button class="btn danger sm" value="yes">Excluir</button></div>
+  </form>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/preview.js?v=4" defer></script>
+<script src="js/admin.js?v=5" defer></script>
+</body>
+</html>
