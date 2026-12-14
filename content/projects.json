@@ -86,5 +86,37 @@
       "Google Calendar API: sincronização das agendas por OAuth",
       "WhatsApp: mensagens prontas com link para a cliente"
     ]
+  },
+  {
+    "id": "p9a5c0d8fd7",
+    "n": "Mapa de viagem para casais",
+    "c": "Projeto pessoal",
+    "k": "land",
+    "col": "#d9303e",
+    "d": "Mapa de viagem em pixel art para usar no celular: roteiro, GPS ao vivo, bússola e rotas dentro do próprio mapa. Projeto pessoal, com o código aberto no GitHub.",
+    "t": [
+      "JavaScript",
+      "Leaflet",
+      "GPS",
+      "OpenStreetMap"
+    ],
+    "live": "",
+    "code": "https://github.com/VictorJS6/mapa-viagem-aranha",
+    "img": "/uploads/mapa-viagem-exemplo.jpg",
+    "pdf": "",
+    "featured": true,
+    "about": "Um mapa para levar na viagem. Dá para montar o roteiro do dia, ver onde você está em tempo real, girar o mapa com dois dedos e saber para onde está virado pela bússola do celular. As rotas a pé e de carro e os trajetos de metrô aparecem no próprio mapa.\n\nFiz como projeto pessoal e deixei o código aberto para outros casais usarem: os dados ficam num arquivo só, fácil de trocar. O visual é inspirado em quadrinhos de super-herói. É um projeto de fã, com desenhos feitos à mão, sem ligação com editoras ou estúdios.",
+    "done": [
+      "Roteiro do dia com o que é certeza e o que é talvez",
+      "GPS ao vivo, bússola e mapa giratório",
+      "Gravação do caminho percorrido e lugares marcados",
+      "Rotas a pé e de carro dentro do mapa",
+      "Tutorial de metrô com os trajetos desenhados"
+    ],
+    "stack": [
+      "HTML, CSS e JavaScript, sem framework",
+      "Leaflet e OpenStreetMap",
+      "Rotas com OSRM e busca com Nominatim"
+    ]
   }
 ]
