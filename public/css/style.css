@@ -120,8 +120,8 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:1000px){.svc .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.stack{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.stage{order:2;min-height:380px}.pitch{order:1}.contact .in{grid-template-columns:minmax(0,1fr)}nav a.l{display:none}}
-@media(max-width:520px){.steps,.svc .grid{grid-template-columns:minmax(0,1fr)}form .row{grid-template-columns:minmax(0,1fr)}.stage .win{width:78%}.stage{min-height:330px}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.stage{order:2;min-height:0;aspect-ratio:1/1;max-height:560px;margin:8px max(5vw,16px) 24px;overflow:hidden}.stage .win{width:70%}.stage .w1{left:2%;top:2%}.stage .w2{left:28%;top:27%}.stage .w3{left:6%;top:51%}.stage:hover .w1,.stage:hover .w2{transform:none}nav .wrap{flex-wrap:nowrap}nav .btn{min-height:40px;padding:0 16px;font-size:14px;white-space:nowrap}.logo{font-size:18px}.pitch{order:1}.contact .in{grid-template-columns:minmax(0,1fr)}nav a.l{display:none}}
+@media(max-width:520px){.steps,.svc .grid{grid-template-columns:minmax(0,1fr)}form .row{grid-template-columns:minmax(0,1fr)}}
 /* brilho interno que segue o cursor (botões e caixas de vidro) */
 @property --h{syntax:'<number>';inherits:true;initial-value:0}
 .btn,.filters button,.glass{--h:0;transition:--h .35s ease,transform .25s cubic-bezier(.3,1.6,.5,1),background .25s,box-shadow .25s}
