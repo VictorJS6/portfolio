@@ -206,3 +206,13 @@ html.modal{overflow:hidden}
 .case-stack span{color:var(--soft);font-size:14px}
 .case-side{position:sticky;top:12px}
 @media(max-width:820px){.case-top,.case-cols{grid-template-columns:minmax(0,1fr)}.case-side{position:static}}
+
+/* correções Safari/iOS (15/12) */
+html{overflow-x:clip}
+.proj{min-width:0;max-width:100%}
+.proj .win,.proj button.win{max-width:100%;min-width:0;overflow:hidden}
+.proj .shot{position:relative;width:100%;max-width:100%;min-width:0;min-height:0;overflow:hidden}
+.proj .shot img{max-width:100%;min-width:0;min-height:0}
+.proj .meta{flex-wrap:wrap}
+.proj .meta h3{flex:1 1 0;min-width:min(60%,12ch)}
+.proj .kind{white-space:normal;text-align:right}
